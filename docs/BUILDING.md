@@ -292,4 +292,5 @@ git pull
 - [x] Elastic Observability showcase
 - [x] AlertZero showcase
 - [x] What is Elastic Defend showcase
+- [x] Self-Managed Licensing showcase
 - [ ] Additional showcases: EIS, …
