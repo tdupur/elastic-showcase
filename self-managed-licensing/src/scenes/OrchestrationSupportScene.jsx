@@ -1,22 +1,16 @@
 import { motion } from 'framer-motion'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faServer, faCubes, faHeadset, faCheck, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faCubes, faHeadset, faCheck, faXmark } from '@fortawesome/free-solid-svg-icons'
 import { useTheme } from '../context/ThemeContext'
 import { SceneHeader, Card, tierColors } from '../components/ui'
 
 const COLS = [
   {
-    icon: faServer, title: 'Elastic Cloud Enterprise (ECE)',
-    pitch: 'Run your own Elastic Cloud on bare metal, VMs, or private or public cloud.',
-    basic: 'Not included. All 12 ECE capabilities are Enterprise.',
-    ent: ['Centrally provision and monitor many clusters', 'Single-click upgrades and scaling', 'Deployment autoscaling', 'Automated periodic snapshots', 'Resource tagging, user and role management', 'Cross-cluster search and replication across installations'],
-  },
-  {
     icon: faCubes, title: 'Elastic Cloud on Kubernetes (ECK)',
     pitch: 'The Kubernetes operator for the Elastic Stack.',
     basic: 'Deploy the stack, manage multiple clusters, single-command upgrades, default security.',
     ent: ['Autoscaling Elasticsearch and ML nodes', 'Cross-cluster replication and search within or outside Kubernetes', 'Deploy Search and Elastic Maps Server on Kubernetes'],
-    note: 'ECE/ECK-billed Enterprise subscriptions must agree to additional terms.',
+    note: 'ECK-billed Enterprise subscriptions must agree to additional terms.',
   },
   {
     icon: faHeadset, title: 'Support',
@@ -40,9 +34,9 @@ function OrchestrationSupportScene() {
           eyebrow="Enterprise: Orchestration & Support"
           before="Operate It"
           gradient="Like a Platform"
-          sub="Running many clusters, on Kubernetes or your own cloud, with a team behind you around the clock."
+          sub="Running Elastic on Kubernetes, with a team behind you around the clock."
         />
-        <div className="grid grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 gap-5 max-w-4xl mx-auto">
           {COLS.map((col, i) => (
             <motion.div key={col.title} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 + i * 0.12 }}>
               <Card isDark={isDark} className="p-5 h-full flex flex-col">

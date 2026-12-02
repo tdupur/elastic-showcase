@@ -35,7 +35,7 @@ const TIERS = [
       'AI and ML: Agent Builder, ELSER, Inference API, anomaly detection',
       'Cross-cluster replication, searchable snapshots, advanced rebalancing',
       'Security depth: ransomware prevention, Attack Discovery, host isolation',
-      'ECE orchestration and ECK autoscaling',
+      'ECK autoscaling for Elasticsearch and ML nodes',
     ],
     license: 'Resource-based pricing: you pay for the data you use.',
     support: '24/7/365 support. Critical issues answered in 1 hour.',
@@ -57,7 +57,7 @@ function TwoChoicesScene() {
           before="Two Choices for"
           gradient="Self-Managed"
           after="Elastic"
-          sub="For a net-new self-managed customer, the decision is simple: run Free and Open (Basic), or buy Enterprise."
+          sub="For self-managed Elastic, the choice is simple: run Free and Open (Basic), or subscribe to Enterprise."
         />
 
         <div className="grid md:grid-cols-2 gap-5">

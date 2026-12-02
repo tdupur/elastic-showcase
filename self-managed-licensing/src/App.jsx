@@ -45,8 +45,8 @@ const scenes = [
   { id: 'resilience-cost', component: ResilienceCostScene, title: 'Resilience, Scale & Cost', description: 'CCR, searchable snapshots, Watcher', duration: '3 min' },
   { id: 'ingest-fleet', component: IngestFleetScene, title: 'Ingest, Fleet & Connectors', description: 'Agents at scale and business content', duration: '2 min' },
   { id: 'solutions', component: SolutionsScene, title: 'Observability & Security', description: 'Solution depth, Basic vs Enterprise', duration: '4 min' },
-  { id: 'orchestration-support', component: OrchestrationSupportScene, title: 'Orchestration & Support', description: 'ECE, ECK and 24/7/365 support', duration: '3 min' },
-  { id: 'triggers', component: TriggersScene, title: 'Discovery Triggers', description: 'What customers say that points to Enterprise', duration: '3 min' },
+  { id: 'orchestration-support', component: OrchestrationSupportScene, title: 'Orchestration & Support', description: 'ECK and 24/7/365 support', duration: '3 min' },
+  { id: 'triggers', component: TriggersScene, title: 'Discovery Triggers', description: 'Seller-facing: signs a customer needs Enterprise (hidden by default)', duration: '3 min', defaultHidden: true },
   { id: 'explorer', component: ExplorerScene, title: 'Feature Explorer', description: 'Search every feature line', duration: '3 min' },
   { id: 'next-steps', component: NextStepsScene, title: 'Next Steps', description: 'Your path forward' },
 ]

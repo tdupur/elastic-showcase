@@ -5,8 +5,7 @@ import { SceneHeader, CompareRows, Footnote } from '../components/ui'
 const ROWS = [
   { need: 'Sign in with your identity provider', icon: faIdBadge,
     basic: ['Native and file auth', 'API keys'],
-    ent: ['SSO: SAML, OpenID Connect, Kerberos, JWT', 'LDAP, PKI, Active Directory', 'Custom realms', 'Token Service'],
-    note: 'LDAP, PKI and Active Directory are not available on Elastic Cloud Enterprise deployments.' },
+    ent: ['SSO: SAML, OpenID Connect, Kerberos, JWT', 'LDAP, PKI, Active Directory', 'Custom realms', 'Token Service'] },
   { need: 'Control who sees which data', icon: faUserLock,
     basic: ['Role-based access control', 'Kibana Spaces', 'Kibana feature controls'],
     ent: ['Field- and document-level security', 'Attribute-based access control', 'Kibana sub-feature privileges'] },
