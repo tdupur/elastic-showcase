@@ -52,7 +52,7 @@ Expand a pillar to see its showcases. Click a URL to open it, or right-click to 
 | **Platform Workflows** | YAML automation in Kibana: insights to outcomes | [https://elastic-platform-workflow.vercel.app](https://elastic-platform-workflow.vercel.app) | `elastic-platform-workflow/` | 11 |
 | **Elastic Agent Builder** | Custom AI agents on enterprise data: tools, skills | [https://elastic-agent-builder-showcase.vercel.app](https://elastic-agent-builder-showcase.vercel.app) | `elastic-agent-builder/` | 10 |
 | **Agent Builder Skills** | Reusable skills that give agents domain expertise | [https://elastic-ab-skills.vercel.app](https://elastic-ab-skills.vercel.app) | `elastic-ab-skills/` | 10 |
-| **Self-Managed Licensing** | Free and Open (Basic) vs Enterprise: every feature, side by side | *(deploy Vercel project — root dir: `self-managed-licensing`)* | `self-managed-licensing/` | 16 |
+| **Self-Managed Licensing** | Free and Open (Basic) vs Enterprise: every feature, side by side | [https://elastic-self-managed-licensing-subs.vercel.app](https://elastic-self-managed-licensing-subs.vercel.app) | `self-managed-licensing/` | 16 |
 
 </details>
 
