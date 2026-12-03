@@ -53,7 +53,7 @@ Expand a pillar to see its showcases. Click a URL to open it, or right-click to 
 | **Elastic Agent Builder** | Custom AI agents on enterprise data: tools, skills | [https://elastic-agent-builder-showcase.vercel.app](https://elastic-agent-builder-showcase.vercel.app) | `elastic-agent-builder/` | 10 |
 | **Agent Builder Skills** | Reusable skills that give agents domain expertise | [https://elastic-ab-skills.vercel.app](https://elastic-ab-skills.vercel.app) | `elastic-ab-skills/` | 10 |
 | **Self-Managed Licensing** | Free and Open (Basic) vs Enterprise: every feature, side by side | [https://elastic-self-managed-licensing-subs.vercel.app](https://elastic-self-managed-licensing-subs.vercel.app) | `self-managed-licensing/` | 16 |
-| **Cloud Feature Matrix** | Elastic Cloud features compared across Gold, Platinum, and Enterprise tiers | *(deploy Vercel project — root dir: `elastic-cloud-feature-matrix`)* | `elastic-cloud-feature-matrix/` | 11 |
+| **Cloud Feature Matrix** | Elastic Cloud features compared across Gold, Platinum, and Enterprise tiers | [https://elastic-cloud-feature-matrix.vercel.app](https://elastic-cloud-feature-matrix.vercel.app) | `elastic-cloud-feature-matrix/` | 11 |
 
 </details>
 
