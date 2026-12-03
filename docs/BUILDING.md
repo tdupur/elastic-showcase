@@ -293,4 +293,5 @@ git pull
 - [x] AlertZero showcase
 - [x] What is Elastic Defend showcase
 - [x] Self-Managed Licensing showcase
+- [x] Elastic Cloud Feature Matrix showcase
 - [ ] Additional showcases: EIS, …
