@@ -17,6 +17,7 @@ import WalkthroughScene from './scenes/WalkthroughScene'
 import BeyondTriageScene from './scenes/BeyondTriageScene'
 import AutonomyScene from './scenes/AutonomyScene'
 import OpenByDesignScene from './scenes/OpenByDesignScene'
+import TryItScene from './scenes/TryItScene'
 import { createSync, openPresenter } from './presenter/sync'
 import Navigation from './components/Navigation'
 import ProgressBar from './components/ProgressBar'
@@ -41,6 +42,7 @@ const scenes = [
   { id: 'beyond-triage', component: BeyondTriageScene, title: 'Beyond Triage', description: 'Hunting and rule tuning', duration: '3 min' },
   { id: 'autonomy', component: AutonomyScene, title: 'Autonomy Controls', description: 'Decide how much to delegate', duration: '2 min' },
   { id: 'open-by-design', component: OpenByDesignScene, title: 'Open by Design', description: 'Any model, any environment', duration: '2 min' },
+  { id: 'try-it', component: TryItScene, title: 'Try the Demo', description: 'Scan the QR code', duration: '1 min' },
   { id: 'next-steps', component: NextStepsScene, title: 'Next Steps', description: 'Your path forward' },
 ]
 

@@ -125,6 +125,15 @@ export const NOTES = {
       'Open = model and deployment choice, plus the Agent Builder and Workflows foundation.',
     ],
   },
+  'try-it': {
+    minutes: 1,
+    say: [
+      '"Pull out your phone and point the camera at the code."',
+      'It opens the same click-through demo you just saw, so people can explore at their own pace.',
+    ],
+    doIt: ['Leave this slide up for a few seconds while people scan. Settings can override the demo URL.'],
+    watch: ['Test the QR code and Wi-Fi before you start. The code follows the demo URL set in Settings.'],
+  },
   'next-steps': {
     minutes: 1,
     say: [
