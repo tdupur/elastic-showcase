@@ -294,4 +294,5 @@ git pull
 - [x] What is Elastic Defend showcase
 - [x] Self-Managed Licensing showcase
 - [x] Elastic Cloud Feature Matrix showcase
+- [x] What is Elastic nightshift showcase
 - [ ] Additional showcases: EIS, …
