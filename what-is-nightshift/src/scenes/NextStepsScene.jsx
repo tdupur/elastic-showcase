@@ -4,7 +4,7 @@ import { useTheme } from '../context/ThemeContext'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faArrowRight, faArrowLeft, faBook, faFlask, faComments, faCirclePlay } from '@fortawesome/free-solid-svg-icons'
 
-const FALLBACK_DEMO_URL = 'https://elastic.navattic.com/'
+const FALLBACK_DEMO_URL = 'https://elastic.navattic.com/2ak0yi6'
 
 const actions = [
   {

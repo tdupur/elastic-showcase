@@ -26,7 +26,7 @@ Expand a pillar to see its showcases. Click a URL to open it, or right-click to 
 | Showcase | What it covers | URL | Folder | Scenes |
 |---|---|---|---|--:|
 | **Elastic Observability** | Unified logs, metrics, traces, and AIOps at any scale | [https://what-is-observability.vercel.app](https://what-is-observability.vercel.app) | `what-is-observability/` | 10 |
-| **What is Elastic nightshift** | AI SRE in Observability: detection, investigations, context (tech preview) | *(deploy Vercel project — root dir: `what-is-nightshift`)* | `what-is-nightshift/` | 15 |
+| **What is Elastic nightshift** | AI SRE in Observability: detection, investigations, context (tech preview) | [https://what-is-nightshift.vercel.app](https://what-is-nightshift.vercel.app) | `what-is-nightshift/` | 15 |
 
 </details>
 
